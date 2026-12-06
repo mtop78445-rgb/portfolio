@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projets — Gabriel CIOBANU</title>
+<meta name="description" content="Portfolio de Gabriel CIOBANU — BTS SIO option SISR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html">GC<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul class="menu" id="menu"><li><a href="index.html">Accueil</a></li><li><a href="projets.html" class=active>Projets</a></li><li><a href="veille.html">Veille</a></li><li><a href="tableau.html">Tableau</a></li><li><a class="cv" href="docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">CV</a></li></ul>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap">
+  <p class="kicker">Projets</p>
+  <h1>Réalisations et interventions</h1>
+  <p class="sum">Chaque projet : un contexte, ce que j'ai fait, et ses limites.</p>
+  <div class="filters" role="group" aria-label="Filtrer les projets"><button type="button" data-f="all" aria-pressed="true">Tous</button><button type="button" data-f="ecole" aria-pressed="false">École</button><button type="button" data-f="entreprise" aria-pressed="false">Entreprise</button><button type="button" data-f="perso" aria-pressed="false">Perso</button></div>
+  <div class="grid g3"><a class="pcard" href="projets/lab-stadiumcompany.html" data-cat="ecole"><div class="vis"><div class="big">8 VM<small>PFSENSE · AD · DNS</small></div></div><div class="body"><span class="kicker">École · Cahier des charges E6</span><h3>Infrastructure StadiumCompany : pfSense, Active Directory et DNS</h3><p>Une infrastructure Windows/Linux complète, virtualisée, derrière un pare-feu pfSense.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/securisation-linux.html" data-cat="ecole"><div class="vis"><img src="img/p/linux/01.jpg" alt="" loading="lazy"></div><div class="body"><span class="kicker">École · TP 2</span><h3>Sécurisation d&#x27;un serveur Linux</h3><p>Durcir un serveur Ubuntu : comptes, droits, SSH par clé, pare-feu et journaux.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/technova.html" data-cat="ecole"><div class="vis"><div class="big">3 SITES<small>VLAN · ROUTAGE · NAT</small></div></div><div class="body"><span class="kicker">École · Projet de synthèse</span><h3>TechNova : réseau d&#x27;entreprise sur 3 sites</h3><p>Paris, Lyon et Bordeaux reliés : VLAN, routage, NAT et DHCP sous Cisco.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/stadiumcompany-reseau.html" data-cat="ecole"><div class="vis"><img src="img/p/stadium/01.jpg" alt="" loading="lazy"></div><div class="body"><span class="kicker">École · TP Administration réseau</span><h3>StadiumCompany : VLAN, VTP et routage</h3><p>Découper et relier le réseau d&#x27;un stade : 7 VLAN, 4 routeurs.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/haproxy.html" data-cat="ecole"><div class="vis"><img src="img/p/haproxy/01.jpg" alt="" loading="lazy"></div><div class="body"><span class="kicker">École · Haute disponibilité</span><h3>Répartition de charge web avec HAProxy</h3><p>Deux serveurs Apache derrière HAProxy : si l&#x27;un tombe, le site reste en ligne.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/labs.html" data-cat="ecole"><div class="vis"><div class="big">6 LABS<small>LINUX · WINDOWS · CISCO</small></div></div><div class="body"><span class="kicker">École · Labs</span><h3>Labs &amp; pratiques SISR</h3><p>Les autres manipulations faites en cours, sur machines virtuelles ou Packet Tracer.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/lacroixsavac.html" data-cat="entreprise"><div class="vis"><div class="big">ALTERNANCE<small>SUPPORT · AD · SÉCURITÉ</small></div></div><div class="body"><span class="kicker">Entreprise · Alternance 2e année</span><h3>Support et administration — LACROIXSAVAC</h3><p>Technicien support dans un groupe de transport de voyageurs d&#x27;environ 1 800 salariés.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/circle-consulting.html" data-cat="entreprise"><div class="vis"><div class="big">PC · MAC<small>DIAGNOSTIC · RÉPARATION</small></div></div><div class="body"><span class="kicker">Entreprise · Alternance 1re année</span><h3>Reconditionnement de matériel — Circle Consulting</h3><p>Diagnostic, réparation et remise en état de PC et de MacBook, en volume.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/business-pc.html" data-cat="perso"><div class="vis"><div class="big">31 PIÈCES<small>SUIVIES · TESTÉES · MONTÉES</small></div></div><div class="body"><span class="kicker">Perso · Achat-revente</span><h3>Montage et revente de PC</h3><p>J&#x27;achète des pièces d&#x27;occasion, je teste, je monte et je revends des PC complets.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/bot-vinted.html" data-cat="perso"><div class="vis"><div class="big">BOT<small>PYTHON · TELEGRAM</small></div></div><div class="body"><span class="kicker">Perso · Automatisation</span><h3>Bot d&#x27;alertes Vinted</h3><p>Un script Python qui surveille les annonces de composants et m&#x27;alerte sur Telegram.</p><span class="go">Voir le projet →</span></div></a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>Gabriel CIOBANU — BTS SIO SISR — IRIS Paris</span>
+  <span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></span>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Capture agrandie"><div><img alt=""><p></p></div></div>
+<script src="assets/main.js"></script>
+</body>
+</html>

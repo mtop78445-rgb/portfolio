@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TechNova : réseau d&#x27;entreprise sur 3 sites — Gabriel CIOBANU</title>
+<meta name="description" content="Paris, Lyon et Bordeaux reliés : VLAN, routage, NAT et DHCP sous Cisco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html">GC<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul class="menu" id="menu"><li><a href="../index.html">Accueil</a></li><li><a href="../projets.html" class=active>Projets</a></li><li><a href="../veille.html">Veille</a></li><li><a href="../tableau.html">Tableau</a></li><li><a class="cv" href="../docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">CV</a></li></ul>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap">
+  <a class="back" href="../projets.html">← Tous les projets</a>
+  <p class="kicker" style="margin-top:28px">École · Projet de synthèse · Juin 2026</p>
+  <h1>TechNova : réseau d&#x27;entreprise sur 3 sites</h1>
+  <p class="sum">Paris, Lyon et Bordeaux reliés : VLAN, routage, NAT et DHCP sous Cisco.</p>
+  <div class="facts"><div><span>Cadre</span><b>TP IRIS</b></div><div><span>Période</span><b>Juin 2026</b></div><div><span>Outil</span><b>Packet Tracer</b></div><div><span>Sites</span><b>3</b></div></div>
+  <div class="blocks">
+    <div class="block wide"><h2>Contexte</h2><p>La PME TechNova a 3 sites. Il faut segmenter le siège, relier les sites et donner accès à Internet.</p></div>
+    <div class="block"><h2>Ce que ça démontre</h2><ul><li>VLAN Direction, Commercial, DSI + VLAN 99 de gestion</li><li>Trunk 802.1Q avec VLAN natif 99</li><li>Routage inter-VLAN par sous-interfaces</li><li>Routes statiques entre les sites</li><li>NAT/PAT vers Internet (ACL 1)</li><li>DHCP sur le routeur</li></ul></div>
+    <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">Cisco IOS</span><span class="chip a">Packet Tracer</span><span class="chip a">VLAN</span><span class="chip a">802.1Q</span><span class="chip a">NAT/PAT</span><span class="chip a">DHCP</span></div></div>
+    
+    <div class="block wide"><h2>Preuve</h2><div class="term">R-Paris-01# show interfaces trunk
+Port     Mode   Encapsulation  Status     Native vlan
+Gig0/2   on     802.1q         <span class="ok">trunking</span>   99
+Port     Vlans allowed on trunk
+Gig0/2   10,20,30,99
+
+R-Lyon# show ip route static
+S    192.168.10.0/24 [1/0] via 10.0.0.1
+S    192.168.20.0/24 [1/0] via 10.0.0.1
+S    192.168.30.0/24 [1/0] via 10.0.0.1
+S    192.168.50.0/24 [1/0] via 10.0.0.6
+
+R-Paris-01# show ip nat translations
+icmp 203.0.113.1:21   192.168.10.10:21   8.8.8.8:21   8.8.8.8:21</div></div>
+    <div class="block lim wide"><h2>Limites</h2><ul><li>Le routeur de Paris n&#x27;a pas de route vers Lyon et Bordeaux</li><li>Lien de secours Paris–Bordeaux (route flottante) non configuré</li><li>Preuves en sorties de commandes, sans captures</li></ul></div>
+  </div>
+<div class="block wide" style="margin-top:18px"><h2>Documents</h2><div class="docs"><a class="btn primary" href="../docs/TechNova_CIOBANU.pkt" target="_blank" rel="noopener">Fichier Packet Tracer ↓</a></div></div></div></section>
+</main>
+<footer><div class="wrap">
+  <span>Gabriel CIOBANU — BTS SIO SISR — IRIS Paris</span>
+  <span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></span>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Capture agrandie"><div><img alt=""><p></p></div></div>
+<script src="../assets/main.js"></script>
+</body>
+</html>

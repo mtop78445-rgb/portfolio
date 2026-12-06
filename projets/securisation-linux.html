@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sécurisation d&#x27;un serveur Linux — Gabriel CIOBANU</title>
+<meta name="description" content="Durcir un serveur Ubuntu : comptes, droits, SSH par clé, pare-feu et journaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html">GC<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul class="menu" id="menu"><li><a href="../index.html">Accueil</a></li><li><a href="../projets.html" class=active>Projets</a></li><li><a href="../veille.html">Veille</a></li><li><a href="../tableau.html">Tableau</a></li><li><a class="cv" href="../docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">CV</a></li></ul>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap">
+  <a class="back" href="../projets.html">← Tous les projets</a>
+  <p class="kicker" style="margin-top:28px">École · TP 2 · Oct. 2026</p>
+  <h1>Sécurisation d&#x27;un serveur Linux</h1>
+  <p class="sum">Durcir un serveur Ubuntu : comptes, droits, SSH par clé, pare-feu et journaux.</p>
+  <div class="facts"><div><span>Cadre</span><b>TP IRIS</b></div><div><span>Période</span><b>Oct. 2026</b></div><div><span>Système</span><b>Ubuntu Server 26.04</b></div><div><span>Résultat</span><b>27 OK / 0 KO</b></div></div>
+  <div class="blocks">
+    <div class="block wide"><h2>Contexte</h2><p>Un serveur doit héberger un futur site web. Objectif : n&#x27;autoriser que le strict nécessaire.</p></div>
+    <div class="block"><h2>Ce que ça démontre</h2><ul><li>Utilisateurs, groupes et sudo plutôt que root</li><li>Répertoire protégé /srv/website (droits par groupe)</li><li>SSH par clé ED25519, mot de passe et root refusés</li><li>Pare-feu UFW : tout bloqué sauf 22, 80 et 443</li><li>Lecture des journaux SSH (échecs et réussites)</li><li>Script de validation : 27 tests OK, 0 KO</li></ul></div>
+    <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">Ubuntu Server</span><span class="chip a">OpenSSH</span><span class="chip a">UFW</span><span class="chip a">sudo</span><span class="chip a">journalctl</span><span class="chip a">Bash</span></div></div>
+    
+    
+    <div class="block lim wide"><h2>Limites</h2><ul><li>Environnement de TP sur machines virtuelles</li><li>Ports 80/443 ouverts avant l&#x27;installation du site</li><li>Pas de protection anti-bruteforce (fail2ban)</li></ul></div>
+  </div>
+<div class="block wide" style="margin-top:18px"><h2>Galerie — captures d'écran</h2><div class="gal"><button type="button" data-src="../img/p/linux/01.jpg" data-cap="Script de validation : 27 OK / 0 KO"><img src="../img/p/linux/01.jpg" alt="Script de validation : 27 OK / 0 KO" loading="lazy"><span>01</span></button><button type="button" data-src="../img/p/linux/02.jpg" data-cap="Connexion root et mot de passe refusées"><img src="../img/p/linux/02.jpg" alt="Connexion root et mot de passe refusées" loading="lazy"><span>02</span></button><button type="button" data-src="../img/p/linux/03.jpg" data-cap="Règles du pare-feu UFW"><img src="../img/p/linux/03.jpg" alt="Règles du pare-feu UFW" loading="lazy"><span>03</span></button><button type="button" data-src="../img/p/linux/04.jpg" data-cap="Clé publique autorisée"><img src="../img/p/linux/04.jpg" alt="Clé publique autorisée" loading="lazy"><span>04</span></button><button type="button" data-src="../img/p/linux/05.jpg" data-cap="Inventaire du serveur"><img src="../img/p/linux/05.jpg" alt="Inventaire du serveur" loading="lazy"><span>05</span></button><button type="button" data-src="../img/p/linux/06.jpg" data-cap="Ports en écoute"><img src="../img/p/linux/06.jpg" alt="Ports en écoute" loading="lazy"><span>06</span></button></div></div><div class="block wide" style="margin-top:18px"><h2>Documents</h2><div class="docs"><a class="btn primary" href="../docs/CR_Securisation_Linux_CIOBANU.pdf" target="_blank" rel="noopener">Compte rendu (PDF, 26 p.) ↓</a></div></div></div></section>
+</main>
+<footer><div class="wrap">
+  <span>Gabriel CIOBANU — BTS SIO SISR — IRIS Paris</span>
+  <span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></span>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Capture agrandie"><div><img alt=""><p></p></div></div>
+<script src="../assets/main.js"></script>
+</body>
+</html>

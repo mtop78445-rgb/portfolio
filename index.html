@@ -1,110 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="claude:viewport-fit-sides" content="cover">
-<title>Portfolio Gabriel CIOBANU</title>
+<title>Gabriel CIOBANU — BTS SIO · SISR</title>
+<meta name="description" content="Portfolio de Gabriel CIOBANU — BTS SIO option SISR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="nav">
-  <div class="nav-in">
-    <a class="brand" href="./">Gabriel CIOBANU <span>SIO SISR</span></a>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
-    <ul class="menu" id="menu"><li><a href="./" class="active">Accueil</a></li><li><a href="e5.html">Épreuve E5</a></li><li><a href="e6.html">Épreuve E6</a></li><li><a href="entreprise.html">Entreprise</a></li><li><a href="veille.html">Veille Technologique</a></li></ul>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html">GC<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul class="menu" id="menu"><li><a href="index.html" class=active>Accueil</a></li><li><a href="projets.html">Projets</a></li><li><a href="veille.html">Veille</a></li><li><a href="tableau.html">Tableau</a></li><li><a class="cv" href="docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">CV</a></li></ul>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Réseaux · Systèmes · Sécurité</p>
+    <h1>Gabriel<br>Ciobanu</h1>
+    <p class="tag">Technicien support en alternance. Je monte, configure et sécurise des réseaux et des serveurs.</p>
+    <p class="meta">BTS SIO · SISR · IRIS PARIS · 2025–2027</p>
+    <div class="btns"><a class="btn primary" href="projets.html">Voir mes projets</a><a class="btn" href="docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">Mon CV ↓</a></div>
   </div>
-</header>
+  <div class="map"><svg viewBox="0 0 600 250" role="img" aria-label="Carte de mon lab StadiumCompany"><line x1="300" y1="20" x2="300" y2="48"/><text x="300" y="14" text-anchor="middle" fill="#6b7580" font-family="IBM Plex Mono" font-size="10">INTERNET</text><line x1="300" y1="94" x2="300" y2="140"/><line x1="70" y1="140" x2="530" y2="140"/><line x1="70" y1="140" x2="70" y2="168"/><line x1="185" y1="140" x2="185" y2="168"/><line x1="300" y1="140" x2="300" y2="168"/><line x1="415" y1="140" x2="415" y2="168"/><line x1="530" y1="140" x2="530" y2="168"/><g class="node" tabindex="0" data-name="heimdall" data-role="Pare-feu pfSense, passerelle 172.20.1.1"><rect x="250" y="48" width="100" height="46" rx="6"/><text x="300" y="68" text-anchor="middle">heimdall</text><text class="ip" x="300" y="83" text-anchor="middle">pfSense</text></g><g class="node" tabindex="0" data-name="hermes" data-role="Contrôleur de domaine AD + DNS — 172.20.1.2"><rect x="20" y="168" width="100" height="46" rx="6"/><text x="70" y="188" text-anchor="middle">hermes</text><text class="ip" x="70" y="203" text-anchor="middle">.2</text></g><g class="node" tabindex="0" data-name="neptune" data-role="2e contrôleur de domaine — 172.20.1.3"><rect x="135" y="168" width="100" height="46" rx="6"/><text x="185" y="188" text-anchor="middle">neptune</text><text class="ip" x="185" y="203" text-anchor="middle">.3</text></g><g class="node" tabindex="0" data-name="ares" data-role="DNS primaire bts.local — 172.20.1.10"><rect x="250" y="168" width="100" height="46" rx="6"/><text x="300" y="188" text-anchor="middle">ares</text><text class="ip" x="300" y="203" text-anchor="middle">.10</text></g><g class="node" tabindex="0" data-name="aphrodite" data-role="DNS secondaire (transfert de zone) — 172.20.1.11"><rect x="365" y="168" width="100" height="46" rx="6"/><text x="415" y="188" text-anchor="middle">aphrodite</text><text class="ip" x="415" y="203" text-anchor="middle">.11</text></g><g class="node" tabindex="0" data-name="deb-ssh" data-role="Debian déployée par cloud-init — 172.20.1.20"><rect x="480" y="168" width="100" height="46" rx="6"/><text x="530" y="188" text-anchor="middle">deb-ssh</text><text class="ip" x="530" y="203" text-anchor="middle">.20</text></g><text x="535" y="133" text-anchor="end" fill="#6b7580" font-family="IBM Plex Mono" font-size="9.5">172.20.1.0/24</text></svg><p class="info" id="mapinfo">Survole une machine de mon lab StadiumCompany.</p></div>
+</div></section>
 
-<section class="hero" id="accueil">
-  <div class="hero-in">
-    <div class="hero-card">
-      <h1>Gabriel CIOBANU</h1>
-      <p class="sub">Étudiant en BTS SIO SISR</p>
-      <p>Alternant chez <span class="company">LACROIXSAVAC</span><br>Technicien Support Informatique</p>
-      <div class="pills">
-        <a class="pill" href="#profil">Profil</a>
-        <a class="pill" href="#certification">Certification</a>
-        <a class="pill" href="#contact">Contacter</a>
-      </div>
-    </div>
-    <img class="avatar" src="img/photo.jpg" alt="Photo de Gabriel CIOBANU">
+<section class="section"><div class="wrap">
+  <p class="kicker">01 — Parcours</p>
+  <h2>Formation</h2>
+  <div class="tl">
+    <div class="row"><span class="date">09/2025 → 07/2027</span><div><b>BTS SIO — option SISR</b><span>IRIS, École d'informatique & numérique — Paris</span></div></div>
+    <div class="row"><span class="date">2023 → 2025</span><div><b>Bac Pro Métiers de la Vente — mention très bien</b><span>Lycée Cognacq-Jay — Argenteuil</span></div></div>
+    <div class="row"><span class="date">2021 → 2023</span><div><b>CAP Employé polyvalent du commerce</b><span>Lycée Grand Cerf — Bezons</span></div></div>
+    <div class="row"><span class="date">En cours</span><div><b>Cisco CCNA 200-301</b><span>Certification réseau, en préparation</span></div></div>
   </div>
-</section>
+</div></section>
 
-<main class="wrap">
-  <section class="stack" id="profil">
-    <h2 class="page-title blue">Mon Profil</h2>
-    <div class="grid2">
-      <article class="card top-blue">
-        <h2>À propos de moi</h2>
-        <p>Actuellement étudiant en deuxième année de BTS SIO option SISR à l'école IRIS à Paris. Passionné par l'informatique, le montage de PC et les réseaux.</p>
-        <p>Rigoureux, réactif et autonome, je mets en pratique mes compétences en alternance chez LACROIXSAVAC.</p>
-        <p>Langues : roumain, russe, moldave, anglais et français.</p>
-        <a class="btn" href="docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
-      </article>
-      <article class="card top-violet">
-        <h2>Formation &amp; Diplômes</h2>
-        <ul class="clean">
-          <li><strong>BTS SIO SISR</strong> (2025 – aujourd'hui) – IRIS Paris</li>
-          <li><strong>Bac Pro Métiers de la Vente</strong> (2023 – 2025) – mention très bien, Lycée Cognacq-Jay, Argenteuil</li>
-          <li><strong>CAP Employé polyvalent du commerce</strong> (2021 – 2023) – Lycée Grand Cerf, Bezons</li>
-        </ul>
-      </article>
-      <article class="card top-green">
-        <h2>Expériences Pro</h2>
-        <div class="exp"><strong>Technicien Support Informatique – LACROIXSAVAC</strong><span>Depuis sept. 2026 (alternance)</span></div>
-        <div class="exp"><strong>Technicien systèmes et réseaux – Circle Consulting</strong><span>Sept. 2025 – juil. 2026</span></div>
-        <div class="exp"><strong>Préparateur de commandes – Carrefour Montesson</strong><span>Depuis janv. 2025</span></div>
-        <div class="exp"><strong>Services généraux – ReCommerce Solutions</strong><span>2023 – 2025 (stage, job d'été, CDD)</span></div>
-      </article>
-      <article class="card top-blue">
-        <h2>Mes centres d'intérêt</h2>
-        <div class="interests">
-          <span>Réseaux</span><span>Cybersécurité</span><span>Montage PC</span><span>Musculation</span><span>Judo</span><span>Vélo</span><span>Natation</span>
-        </div>
-      </article>
-    </div>
-  </section>
+<section class="section"><div class="wrap">
+  <p class="kicker">02 — Expérience terrain</p>
+  <h2>Ce que je fais en entreprise.</h2>
+  <div class="grid g2">
+    <a class="card" href="projets/lacroixsavac.html" style="text-decoration:none"><span class="date">Depuis 09/2026 · Alternance</span><h3>LACROIXSAVAC — Technicien support</h3><p>Transport de voyageurs, environ 1 800 salariés, Beauchamp (95).</p><div class="chips"><span class="chip">GLPI</span><span class="chip">Active Directory</span><span class="chip">SentinelOne</span><span class="chip">Masterisation</span><span class="chip">Phishing</span><span class="chip">MFA</span></div></a>
+    <a class="card" href="projets/circle-consulting.html" style="text-decoration:none"><span class="date">09/2025 → 07/2026 · Alternance</span><h3>Circle Consulting — Technicien systèmes et réseaux</h3><p>Reconditionnement de PC et de MacBook, Sèvres (92).</p><div class="chips"><span class="chip">Diagnostic</span><span class="chip">Réparation</span><span class="chip">BIOS / UEFI</span><span class="chip">Windows</span><span class="chip">macOS</span></div></a>
+  </div>
+</div></section>
 
-  <section class="stack" id="certification">
-    <h2 class="page-title blue">Mes Certifications</h2>
-    <div class="grid2">
-      <article class="card">
-        <h3>Cisco CCNA 200-301</h3>
-        <p class="muted">Certification réseau Cisco, en cours de préparation.</p>
-      </article>
-    </div>
-  </section>
+<section class="section"><div class="wrap">
+  <p class="kicker">03 — Projets phares</p>
+  <h2>Mes meilleures preuves.</h2>
+  <div class="grid g3"><a class="pcard" href="projets/lab-stadiumcompany.html" data-cat="ecole"><div class="vis"><div class="big">8 VM<small>PFSENSE · AD · DNS</small></div></div><div class="body"><span class="kicker">École · Cahier des charges E6</span><h3>Infrastructure StadiumCompany : pfSense, Active Directory et DNS</h3><p>Une infrastructure Windows/Linux complète, virtualisée, derrière un pare-feu pfSense.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/securisation-linux.html" data-cat="ecole"><div class="vis"><img src="img/p/linux/01.jpg" alt="" loading="lazy"></div><div class="body"><span class="kicker">École · TP 2</span><h3>Sécurisation d&#x27;un serveur Linux</h3><p>Durcir un serveur Ubuntu : comptes, droits, SSH par clé, pare-feu et journaux.</p><span class="go">Voir le projet →</span></div></a><a class="pcard" href="projets/technova.html" data-cat="ecole"><div class="vis"><div class="big">3 SITES<small>VLAN · ROUTAGE · NAT</small></div></div><div class="body"><span class="kicker">École · Projet de synthèse</span><h3>TechNova : réseau d&#x27;entreprise sur 3 sites</h3><p>Paris, Lyon et Bordeaux reliés : VLAN, routage, NAT et DHCP sous Cisco.</p><span class="go">Voir le projet →</span></div></a></div>
+  <div class="btns"><a class="btn" href="projets.html">Tous les projets →</a></div>
+</div></section>
 
-  <section class="stack" id="contact">
-    <h2 class="page-title blue">Contact</h2>
-    <article class="card">
-      <h2>Restons en contact</h2>
-      <p class="muted">N'hésitez pas à me contacter pour échanger sur mes projets ou une opportunité.</p>
-      <div class="contact-grid">
-        <div class="contact-item"><span>Email</span><strong>gabriel.ciobanu.it@gmail.com</strong></div>
-        <div class="contact-item"><span>Téléphone</span><strong>06 95 28 10 33</strong></div>
-        <div class="contact-item"><span>LinkedIn</span><strong><a href="https://www.linkedin.com/in/gabriel-ciobanu-a6929533b/" target="_blank" rel="noopener">Gabriel CIOBANU</a></strong></div>
-      </div>
-    </article>
-  </section>
+<section class="section"><div class="wrap">
+  <p class="kicker">04 — Compétences</p>
+  <h2>Reliées à ce qui les prouve.</h2>
+  <div class="grid g3"><div class="card"><h3>Réseau Cisco : VLAN, routage, NAT</h3><div class="chips"><a class="chip a" href="projets/technova.html" style="text-decoration:none">TechNova</a><a class="chip a" href="projets/stadiumcompany-reseau.html" style="text-decoration:none">StadiumCompany</a></div></div><div class="card"><h3>Windows Server : AD, DNS</h3><div class="chips"><a class="chip a" href="projets/lab-stadiumcompany.html" style="text-decoration:none">Infrastructure StadiumCompany</a><a class="chip a" href="projets/labs.html" style="text-decoration:none">Labs &amp; pratiques SISR</a></div></div><div class="card"><h3>Sécurité Linux : SSH, pare-feu, droits</h3><div class="chips"><a class="chip a" href="projets/securisation-linux.html" style="text-decoration:none">Sécurisation d&#x27;un serveur Linux</a></div></div><div class="card"><h3>Haute disponibilité</h3><div class="chips"><a class="chip a" href="projets/haproxy.html" style="text-decoration:none">Répartition de charge web avec HAProxy</a></div></div><div class="card"><h3>Support et gestion de parc</h3><div class="chips"><a class="chip a" href="projets/lacroixsavac.html" style="text-decoration:none">Support et administration</a><a class="chip a" href="projets/circle-consulting.html" style="text-decoration:none">Reconditionnement de matériel</a></div></div><div class="card"><h3>Matériel : diagnostic, montage, BIOS</h3><div class="chips"><a class="chip a" href="projets/circle-consulting.html" style="text-decoration:none">Reconditionnement de matériel</a><a class="chip a" href="projets/business-pc.html" style="text-decoration:none">Montage et revente de PC</a></div></div></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="kicker">05 — Veille technologique</p>
+  <h2>Deux sujets suivis.</h2>
+  <div class="grid g2">
+    <a class="card" href="veille.html#t1" style="text-decoration:none"><span class="kicker grey">Thème 1</span><h3>L'IA au service de la détection des menaces</h3><p>EDR, analyse comportementale, SentinelOne.</p></a>
+    <a class="card" href="veille.html#t2" style="text-decoration:none"><span class="kicker grey">Thème 2</span><h3>L'authentification forte : MFA et passkeys</h3><p>Pourquoi le mot de passe seul ne suffit plus.</p></a>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="kicker">06 — Contact</p>
+  <h2>On en parle ?</h2>
+  <div class="grid g3">
+    <div class="card"><span class="date">E-mail</span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></div>
+    <div class="card"><span class="date">Téléphone</span><a href="tel:+33695281033">06 95 28 10 33</a></div>
+    <div class="card"><span class="date">LinkedIn</span><a href="https://www.linkedin.com/in/gabriel-ciobanu-a6929533b/" target="_blank" rel="noopener">Gabriel CIOBANU</a></div>
+  </div>
+</div></section>
 </main>
-
-<footer>
-  <p>© Gabriel CIOBANU – Portfolio BTS SIO SISR</p>
-  <p>2026 – Tous droits réservés · <a href="https://www.linkedin.com/in/gabriel-ciobanu-a6929533b/" target="_blank" rel="noopener">LinkedIn</a></p>
-</footer>
-<script>
-  (function () {
-    var b = document.getElementById('burger'), m = document.getElementById('menu');
-    b.addEventListener('click', function () {
-      var o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false');
-    });
-  })();
-</script>
+<footer><div class="wrap">
+  <span>Gabriel CIOBANU — BTS SIO SISR — IRIS Paris</span>
+  <span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></span>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Capture agrandie"><div><img alt=""><p></p></div></div>
+<script src="assets/main.js"></script>
 </body>
 </html>

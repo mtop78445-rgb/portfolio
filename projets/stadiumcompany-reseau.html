@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StadiumCompany : VLAN, VTP et routage — Gabriel CIOBANU</title>
+<meta name="description" content="Découper et relier le réseau d&#x27;un stade : 7 VLAN, 4 routeurs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="../index.html">GC<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul class="menu" id="menu"><li><a href="../index.html">Accueil</a></li><li><a href="../projets.html" class=active>Projets</a></li><li><a href="../veille.html">Veille</a></li><li><a href="../tableau.html">Tableau</a></li><li><a class="cv" href="../docs/CV_Gabriel_Ciobanu.pdf" target="_blank" rel="noopener">CV</a></li></ul>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap">
+  <a class="back" href="../projets.html">← Tous les projets</a>
+  <p class="kicker" style="margin-top:28px">École · TP Administration réseau · Mars 2026</p>
+  <h1>StadiumCompany : VLAN, VTP et routage</h1>
+  <p class="sum">Découper et relier le réseau d&#x27;un stade : 7 VLAN, 4 routeurs.</p>
+  <div class="facts"><div><span>Cadre</span><b>TP IRIS</b></div><div><span>Période</span><b>Mars 2026</b></div><div><span>Outil</span><b>Packet Tracer</b></div><div><span>Réseau</span><b>172.20.0.0/22</b></div></div>
+  <div class="blocks">
+    <div class="block wide"><h2>Contexte</h2><p>Le réseau du stade est « à plat ». Il faut isoler chaque service et relier les sites.</p></div>
+    <div class="block"><h2>Ce que ça démontre</h2><ul><li>Plan d&#x27;adressage VLSM : 7 VLAN dans un /22</li><li>VTP serveur / client et liens trunk</li><li>Routage inter-VLAN</li><li>Sécurisation des switchs : enable secret, SSH, port-security</li><li>Routage statique entre 4 routeurs, testé au ping</li></ul></div>
+    <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">Cisco IOS</span><span class="chip a">Packet Tracer</span><span class="chip a">VLAN</span><span class="chip a">VTP</span><span class="chip a">SSH</span><span class="chip a">Routage statique</span></div></div>
+    
+    
+    <div class="block lim wide"><h2>Limites</h2><ul><li>Un tableau d&#x27;adressage du rapport contient des passerelles incohérentes</li><li>Port-security activé sans limite ni action définie</li><li>Aucune redondance</li></ul></div>
+  </div>
+<div class="block wide" style="margin-top:18px"><h2>Galerie — captures d'écran</h2><div class="gal"><button type="button" data-src="../img/p/stadium/01.jpg" data-cap="Schéma de l&#x27;infrastructure"><img src="../img/p/stadium/01.jpg" alt="Schéma de l&#x27;infrastructure" loading="lazy"><span>01</span></button><button type="button" data-src="../img/p/stadium/02.jpg" data-cap="Topologie Packet Tracer"><img src="../img/p/stadium/02.jpg" alt="Topologie Packet Tracer" loading="lazy"><span>02</span></button><button type="button" data-src="../img/p/stadium/03.jpg" data-cap="Interfaces du routeur"><img src="../img/p/stadium/03.jpg" alt="Interfaces du routeur" loading="lazy"><span>03</span></button><button type="button" data-src="../img/p/stadium/04.jpg" data-cap="Switch en client VTP"><img src="../img/p/stadium/04.jpg" alt="Switch en client VTP" loading="lazy"><span>04</span></button><button type="button" data-src="../img/p/stadium/05.jpg" data-cap="VLAN créés"><img src="../img/p/stadium/05.jpg" alt="VLAN créés" loading="lazy"><span>05</span></button></div></div><div class="block wide" style="margin-top:18px"><h2>Documents</h2><div class="docs"><a class="btn primary" href="../docs/CR_StadiumCompany_Reseau_CIOBANU.pdf" target="_blank" rel="noopener">Compte rendu (PDF) ↓</a><a class="btn" href="../docs/StadiumCompany_Admin_Reseau_CIOBANU.pkt" target="_blank" rel="noopener">Fichier Packet Tracer ↓</a></div></div></div></section>
+</main>
+<footer><div class="wrap">
+  <span>Gabriel CIOBANU — BTS SIO SISR — IRIS Paris</span>
+  <span><a href="mailto:gabriel.ciobanu.it@gmail.com">gabriel.ciobanu.it@gmail.com</a></span>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Capture agrandie"><div><img alt=""><p></p></div></div>
+<script src="../assets/main.js"></script>
+</body>
+</html>
