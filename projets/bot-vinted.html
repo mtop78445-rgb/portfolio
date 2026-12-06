@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bot d&#x27;alertes Vinted — Gabriel CIOBANU</title>
-<meta name="description" content="Un script Python qui surveille les annonces de composants et m&#x27;alerte sur Telegram.">
+<meta name="description" content="Un script Python qui surveille les nouvelles annonces de composants et m&#x27;alerte sur Telegram avant les autres acheteurs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,15 +22,22 @@
   <a class="back" href="../projets.html">← Tous les projets</a>
   <p class="kicker" style="margin-top:28px">Perso · Automatisation · 2026</p>
   <h1>Bot d&#x27;alertes Vinted</h1>
-  <p class="sum">Un script Python qui surveille les annonces de composants et m&#x27;alerte sur Telegram.</p>
-  <div class="facts"><div><span>Cadre</span><b>Projet perso</b></div><div><span>Langage</span><b>Python</b></div><div><span>Alertes</span><b>Telegram</b></div><div><span>Exécution</span><b>PC Windows</b></div></div>
+  <p class="sum">Un script Python qui surveille les nouvelles annonces de composants et m&#x27;alerte sur Telegram avant les autres acheteurs.</p>
+  <div class="facts"><div><span>Cadre</span><b>Projet perso</b></div><div><span>Langage</span><b>Python</b></div><div><span>Alertes</span><b>Telegram</b></div><div><span>Machine</span><b>Mini-PC dédié H24</b></div></div>
   <div class="blocks">
-    <div class="block wide"><h2>Contexte</h2><p>Les bonnes affaires partent vite. Le bot surveille à ma place les annonces qui m&#x27;intéressent.</p></div>
-    <div class="block"><h2>Ce que ça démontre</h2><ul><li>Script Python qui interroge les annonces</li><li>Filtres sur les composants recherchés</li><li>Notifications instantanées sur Telegram</li></ul></div>
-    <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">Python</span><span class="chip a">API Telegram</span><span class="chip a">Windows</span></div></div>
+    <div class="block wide"><h2>Contexte</h2><p>Sur Vinted, les bonnes affaires partent en quelques minutes. Le bot surveille à ma place et me prévient tout de suite.</p></div>
+    <div class="block"><h2>Ce que ça démontre</h2><ul><li>Surveillance des nouvelles annonces par catégorie : RAM, cartes graphiques, SSD, processeurs, cartes mères</li><li>Pour chaque modèle : un prix cible et un prix plafond</li><li>Un canal Telegram par catégorie</li><li>Tourne en continu sur un mini-PC dédié (Unowhy Y13) avec un 2e écran</li><li>Modifiable à distance via AnyDesk</li></ul></div>
+    <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">Python</span><span class="chip a">API Telegram</span><span class="chip a">Windows</span><span class="chip a">AnyDesk</span><span class="chip a">Claude Code</span></div></div>
+    <div class="block wide"><h2>Le circuit d&#x27;une alerte</h2><div class="term">nouvelle annonce Vinted
+   │
+   ├─ catégorie connue ?          (RAM, GPU, SSD, CPU, carte mère)
+   ├─ modèle dans ma liste ?
+   ├─ prix ≤ prix plafond ?
+   │
+   └─ <span class="ok">alerte Telegram</span> → canal de la catégorie → j'évalue → j'achète ou je passe</div></div>
     
     
-    <div class="block lim wide"><h2>Limites</h2><ul><li>Tourne seulement quand mon PC est allumé</li><li>Captures à ajouter</li></ul></div>
+    <div class="block lim wide"><h2>Limites</h2><ul><li>Développé avec l&#x27;aide d&#x27;une IA (Claude Code), que je modifie et fais évoluer moi-même</li><li>Captures à ajouter</li></ul></div>
   </div>
 </div></section>
 </main>

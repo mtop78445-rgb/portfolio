@@ -28,6 +28,7 @@
     <div class="block wide"><h2>Contexte</h2><p>Mise en place de l&#x27;infrastructure serveurs de StadiumCompany demandée par le cahier des charges E6 : annuaire, DNS, accès Internet filtré.</p></div>
     <div class="block"><h2>Ce que ça démontre</h2><ul><li>Pare-feu pfSense comme passerelle (5 interfaces)</li><li>Forêt AD stadiumcompany.local sur 3 contrôleurs de domaine</li><li>DNS primaire et secondaire bts.local avec transfert de zone</li><li>Redirecteurs conditionnels entre les deux zones DNS</li><li>Serveur Debian déployé automatiquement (cloud-init) puis testé</li></ul></div>
     <div class="block"><h2>Stack</h2><div class="chips"><span class="chip a">pfSense</span><span class="chip a">Windows Server 2022</span><span class="chip a">AD DS</span><span class="chip a">DNS</span><span class="chip a">PowerShell</span><span class="chip a">Debian 13</span><span class="chip a">cloud-init</span><span class="chip a">VMware Workstation</span></div></div>
+    
     <div class="arch block wide"><h2>Architecture</h2>
 <svg viewBox="0 0 760 300" role="img" aria-label="Schéma : Internet, pare-feu pfSense heimdall, puis le réseau 172.20.1.0/24 avec les serveurs hermes, neptune, neptune2, ares, aphrodite, deb-ssh et xmail">
 <g stroke="#2e3842" stroke-width="1.4" fill="none">
