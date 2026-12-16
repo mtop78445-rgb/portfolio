@@ -202,3 +202,5 @@ footer a { color: var(--muted); }
 .bcards > div > span:last-child { color: var(--muted); font-size: .92rem; }
 .block .steps li { padding-left: 0; }
 .block .steps li::before { position: static; content: counter(s, decimal-leading-zero); color: var(--accent); }
+.block .tbl.kv td:first-child { color: var(--dim); font-family: var(--mono); font-size: .8rem; letter-spacing: .04em; white-space: nowrap; padding-right: 16px; }
+.tbl.kv td:nth-child(2) { text-align: left; }
